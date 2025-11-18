@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summer Training Daily Diary - Ryaz.io</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Summer Training Daily Diary</h1>
+        <h2>Ryaz.io (23 June - 21 July)</h2>
+    </header>
+
+    <!-- <nav>
+        <input type="text" id="search" placeholder="Search diary entries..." onkeyup="searchDiary()">
+    </nav> -->
+
+    <main id="diary-container">
+
+        <!-- TEMPLATE FOR DAILY ENTRIES -->
+        <!-- Repeat this block for each date -->
+
+       <section class="entry">
+    <h3>📅 23 June</h3>
+    <p>
+        Today was the first day of my summer training at Ryaz.io. We were introduced to the training schedule,
+        tools, and the expected final project outcome. The instructor started with the fundamentals of HTML,
+        explaining the structure of a web document, semantic tags, and the importance of clean markup. I built a
+        simple starter webpage using <code>&lt;h1&gt;, &lt;p&gt;, &lt;img&gt;</code> and learned how browsers interpret HTML elements.
+        We also explored document flow and how tags like <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, and
+        <code>&lt;footer&gt;</code> improve accessibility. This foundation will be essential as the Civic Watch project
+        grows in complexity. A small practice snippet:
+        <pre><code>&lt;header&gt;&lt;h1&gt;Welcome to My Page&lt;/h1&gt;&lt;/header&gt;</code></pre>
+    </p>
+</section>
+
+
+        <section class="entry">
+    <h3>📅 24 June</h3>
+    <p>
+        The second day continued with HTML, focusing specifically on working with forms and user inputs. I learned
+        the purpose of different input types like <code>text</code>, <code>email</code>, <code>number</code>, and
+        <code>password</code>. We also looked at form validation using attributes such as 
+        <code>required</code>, <code>pattern</code>, and <code>minlength</code>. I built a multi-field registration form 
+        that will later become part of the user submission workflow in the Civic Watch project. We also discussed 
+        the importance of secure form handling when connecting to a backend. Practice snippet:
+        <pre><code>&lt;input type="email" placeholder="Enter email" required&gt;</code></pre>
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 25 June</h3>
+    <p>
+        Today we began exploring CSS in depth. The instructor explained how CSS is applied internally, externally,
+        and inline, and why external stylesheets are preferred for larger projects. We practiced styling containers,
+        adjusting spacing using <code>margin</code> and <code>padding</code>, and customizing text using 
+        <code>font-size</code> and <code>color</code>. We also linked external files using:
+        <pre><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></pre>
+        I practiced creating visually structured content, which will help when designing the Civic Watch dashboard.
+        Understanding layout fundamentals will allow me to build cleaner UI components later on.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 26 June</h3>
+    <p>
+        CSS layout techniques were the key focus today. We explored the Flexbox model, learning properties such as 
+        <code>display: flex</code>, <code>justify-content</code>, and <code>align-items</code> to position elements
+        efficiently. Responsive design using <code>@media</code> queries was also introduced, helping pages adapt to
+        smaller screens. I redesigned yesterday’s layout into a more responsive structure. A snippet I practiced:
+        <pre><code>@media(max-width:600px){ .container { flex-direction: column; } }</code></pre>
+        This will be crucial when making the Civic Watch site mobile-friendly for broader accessibility.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 27 June</h3>
+    <p>
+        We continued CSS but shifted toward animation and interaction. I learned how to add smooth hover effects 
+        using <code>transition</code> and <code>transform</code>. The session also covered keyframes for simple 
+        animations like fading and sliding elements. I used these effects to enhance buttons and card components:
+        <pre><code>button:hover { transform: scale(1.1); transition: 0.3s; }</code></pre>
+        These UI enhancements will later help improve user experience in the Civic Watch website, especially
+        for actionable items like submitting reports.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 28 June</h3>
+    <p>
+        Today we officially started JavaScript. We covered data types, variables, operators, and conditional
+        statements. I practiced declaring variables using <code>let</code> and <code>const</code> and built simple 
+        logic programs in the console. We also embedded a JavaScript file using:
+        <pre><code>&lt;script src="app.js"&gt;&lt;/script&gt;</code></pre>
+        Later, I created a small interactive button that triggered an alert message using 
+        <code>onclick</code>. This laid the foundation for DOM scripting, which will be heavily used in 
+        building Civic Watch features.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 29 June</h3>
+    <p>
+        JavaScript DOM manipulation was introduced today. I learned how the browser structures web content as a
+        node tree and how JavaScript can dynamically update content. Using 
+        <code>document.getElementById()</code> and <code>innerText</code>, I built a simple counter program:
+        <pre><code>document.getElementById("count").innerText++;</code></pre>
+        I also practiced creating new elements using <code>createElement</code> and appending them to the DOM.
+        This skill will be crucial for building the dynamic report lists in Civic Watch.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 01 July</h3>
+    <p>
+        We learned about JavaScript events such as <code>onclick</code>, <code>keyup</code>, and
+        <code>change</code>. I explored writing event listeners to create responsive user interactions. A useful
+        example practiced today:
+        <pre><code>input.addEventListener("keyup", () => validate());</code></pre>
+        This will be very useful when implementing real-time validation on the Civic Watch complaint submission
+        form. I also practiced event bubbling and capturing to understand how interaction flows through the DOM.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 02 July</h3>
+    <p>
+        Today’s session focused on JSON and API interaction in JavaScript. We learned how data is exchanged
+        between frontend and backend, and how to parse JSON objects. Using the <code>fetch()</code> API, I
+        retrieved dummy data from a sample JSON file:
+        <pre><code>fetch("/data.json").then(res => res.json());</code></pre>
+        Understanding JSON is extremely important since the Civic Watch project will rely on transferring report
+        data between user forms and the backend database.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 03 July</h3>
+    <p>
+        We officially started Spring Boot today. I learned about the project structure, dependencies, and main
+        components like controllers, services, and repositories. I created my first REST endpoint:
+        <pre><code>@GetMapping("/hello") 
+public String hello(){ return "Hello!"; }</code></pre>
+        Running this on localhost gave me confidence in understanding how backend APIs work. This backend
+        knowledge will directly support the Civic Watch application.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 04 July</h3>
+    <p>
+        We covered Spring Boot services and dependency injection today. Using <code>@Autowired</code>, I connected
+        the controller with the service layer. We also created simple model classes and learned about DTOs.
+        Example practiced:
+        <pre><code>@Autowired UserService service;</code></pre>
+        Understanding this layered architecture helps maintain clean code and makes the Civic Watch backend more
+        scalable and secure.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 05 July</h3>
+    <p>
+        Today we connected Spring Boot applications to a MySQL/PostgreSQL database using Spring Data JPA. We
+        practiced CRUD operations through repository interfaces. Example endpoint:
+        <pre><code>@PostMapping("/add")
+public User saveUser(@RequestBody User u){ return repo.save(u); }</code></pre>
+        This will be applied to store user complaints and reports in the Civic Watch system.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 06 July</h3>
+    <p>
+        Today was focused on API testing using Postman. I tested GET, POST, PUT, and DELETE requests for my
+        Spring Boot APIs. I also learned how to send JSON bodies and analyze responses. A sample endpoint tested:
+        <pre><code>GET /api/citizens</code></pre>
+        Testing APIs thoroughly is essential to avoid frontend integration issues later on.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 08 July</h3>
+    <p>
+        Today we connected the frontend with the backend using REST APIs. We used <code>@CrossOrigin("*")</code> to
+        enable CORS temporarily for testing:
+        <pre><code>@CrossOrigin("*")</code></pre>
+        I successfully linked an HTML form with a Spring Boot endpoint. This helped me understand the complete
+        flow from user input to database storage—crucial for Civic Watch.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 09 July</h3>
+    <p>
+        I began designing the Civic Watch dashboard using HTML and CSS. I created navigation bars, side menus, and
+        basic layout containers using Flexbox. A snippet used:
+        <pre><code>nav { display: flex; gap: 20px; }</code></pre>
+        The structure is clean and ready for dynamic integration with backend data.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 10 July</h3>
+    <p>
+        Today I implemented JavaScript-based dynamic rendering. I used arrays to simulate report data and rendered
+        them on the dashboard:
+        <pre><code>reports.forEach(r => render(r));</code></pre>
+        This logic will later be connected to real backend data for displaying public reports.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 11 July</h3>
+    <p>
+        Today I focused on creating the complaint/report submission form for Civic Watch. I implemented
+        JavaScript-based validation to guide users:
+        <pre><code>if(!input.value) showError();</code></pre>
+        The form now provides real-time feedback, improving usability and ensuring clean data submission.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 12 July</h3>
+    <p>
+        I connected the frontend form with the backend using POST requests. Using <code>fetch()</code>, I sent JSON
+        payloads to the Spring Boot API:
+        <pre><code>fetch("/api/report", { method:"POST", body:JSON.stringify(data) });</code></pre>
+        This completed the core submission flow for Civic Watch.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 13 July</h3>
+    <p>
+        I developed backend endpoints to receive and store reports. Using JPA repositories, data is now
+        successfully stored in the database. A sample:
+        <pre><code>@PostMapping("/report")
+public Report add(@RequestBody Report r){ return repo.save(r); }</code></pre>
+        This ensures users can log civic issues smoothly.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 15 July</h3>
+    <p>
+        I enhanced the dashboard UI using CSS cards to display reports:
+        <pre><code>.card { padding:15px; border-radius:8px; }</code></pre>
+        The layout now looks cleaner, more modern, and easier to navigate.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 16 July</h3>
+    <p>
+        Implemented search functionality for reports using JavaScript’s <code>filter()</code>:
+        <pre><code>const result = items.filter(i => i.title.includes(key));</code></pre>
+        This feature helps users quickly find specific complaints in the Civic Watch dashboard.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 17 July</h3>
+    <p>
+        Integrated backend data into the dashboard. Using <code>fetch()</code>, I retrieved reports and rendered
+        them dynamically:
+        <pre><code>fetch("/api/report").then(r => r.json());</code></pre>
+        The system is now functional end-to-end.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 18 July</h3>
+    <p>
+        Today I performed debugging on API responses, validation, and layout issues. I used Spring Boot logs for
+        backend tracing:
+        <pre><code>log.info("Request received");</code></pre>
+        Fixing JSON formatting and CORS issues improved performance and stability.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 19 July</h3>
+    <p>
+        Worked on improving mobile responsiveness using <code>@media</code> queries. The dashboard now adapts well
+        on smaller screens, making the Civic Watch application usable on phones.
+    </p>
+</section>
+
+<section class="entry">
+    <h3>📅 21 July</h3>
+    <p>
+        Final day of training. Completed final corrections, cleaned the UI, and reviewed backend endpoints. 
+        Performed one final run of the entire Civic Watch system. The month-long training greatly improved my 
+        skills in HTML, CSS, JavaScript, Spring Boot, API development, and full-stack integration.
+    </p>
+</section>
+
+    </main>
+
+    <footer>
+        <p>Made by Pawanpreet Singh | Summer Training 2024</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
